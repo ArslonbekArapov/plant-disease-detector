@@ -1,0 +1,64 @@
+{
+  "split": "test",
+  "num_images": 1442,
+  "num_classes": 38,
+  "accuracy": 0.9639,
+  "macro_f1": 0.9629,
+  "weighted_f1": 0.9639,
+  "uncertainty_threshold": {
+    "threshold": 0.5,
+    "flagged_fraction": 0.0832,
+    "accuracy_when_confident": 0.9864,
+    "errors_flagged": 34,
+    "errors_total": 52
+  },
+  "latency_cpu_batch1": {
+    "p50_ms": 15.8,
+    "p95_ms": 20.5,
+    "threads": 4
+  },
+  "params_millions": 4.25,
+  "checkpoint_epoch": 6,
+  "top_confusions": [
+    {
+      "count": 5,
+      "true": "Corn_(maize)___Northern_Leaf_Blight",
+      "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+    },
+    {
+      "count": 3,
+      "true": "Tomato___Late_blight",
+      "predicted": "Potato___Late_blight"
+    },
+    {
+      "count": 3,
+      "true": "Peach___Bacterial_spot",
+      "predicted": "Peach___healthy"
+    },
+    {
+      "count": 2,
+      "true": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "predicted": "Blueberry___healthy"
+    },
+    {
+      "count": 2,
+      "true": "Tomato___Septoria_leaf_spot",
+      "predicted": "Tomato___Early_blight"
+    },
+    {
+      "count": 2,
+      "true": "Tomato___Early_blight",
+      "predicted": "Tomato___Late_blight"
+    },
+    {
+      "count": 2,
+      "true": "Raspberry___healthy",
+      "predicted": "Cherry_(including_sour)___healthy"
+    },
+    {
+      "count": 2,
+      "true": "Potato___healthy",
+      "predicted": "Pepper,_bell___healthy"
+    }
+  ]
+}

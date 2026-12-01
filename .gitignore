@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+data/raw
+data/leaf-map.json
+weights/
+mlruns/
+mlflow.db

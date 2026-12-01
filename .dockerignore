@@ -1,0 +1,13 @@
+data/
+weights/
+mlruns/
+mlflow.db
+reports/
+docs/
+tests/
+.git/
+.github/
+**/__pycache__/
+*.egg-info/
+.venv/
+models/history.json
